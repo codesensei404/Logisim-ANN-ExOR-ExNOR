@@ -1,0 +1,14 @@
+# Logisim files are XML text; keep line endings stable across Windows/Linux/macOS
+*.circ text eol=lf
+*.txt  text eol=lf
+*.py   text eol=lf
+*.pdf  binary
+*.docx binary
+*.jpeg binary
+
+# Make GitHub's language bar include the circuits (shown as XML) instead of showing "Python 100%"
+*.circ linguist-language=XML
+*.circ linguist-detectable=true
+
+# Large generated test vectors should not count as code
+testbench/*.txt linguist-generated=true

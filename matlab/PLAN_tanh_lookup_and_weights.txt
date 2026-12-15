@@ -1,0 +1,84 @@
+Neuron	    |     W1    |     W2    | Wb (bias)
+Y1 (X1, X2)	| −0.92243	| 0.9229	| 0.80811
+Y2 (X1, X2)	| −1.1971	| 1.1976	| −0.82135
+Y3 (X1, X2)	| 14.7048	| 14.6043	| −4.1603
+Y4 (X1, X2)	| 12.9745	| 12.9027	| −22.0829
+Y5 (Y1, Y2)	| −7.9664	| 6.2453	| 9.5445
+Y6 (Y3, Y4)	| −3.6492	| 4.7069	| 8.3561
+
+
+-16, -15.875, Step_size 2^-3 ---AvgErr:3.9968e-15
+-16, -15.75, Step_size 2^-2 ---AvgErr:4.2077e-14
+-16, -15.5, Step_size 2^-1 ---AvgErr:4.5419e-13
+-16, -15, Step_size 2^0 ---AvgErr:6.4847e-12
+-16, -14, Step_size 2^1 ---AvgErr:1.8673e-10
+-16, -12, Step_size 2^2 ---AvgErr:2.9009e-08
+-16, -8, Step_size 2^3 ---AvgErr:0.00020166
+-8, -7.875, Step_size 2^-3 ---AvgErr:4.2531e-08
+-8, -7.75, Step_size 2^-2 ---AvgErr:3.8765e-07
+-8, -7.5, Step_size 2^-1 ---AvgErr:4.0578e-06
+-8, -7, Step_size 2^0 ---AvgErr:5.7617e-05
+-8, -6, Step_size 2^1 ---AvgErr:0.0016593
+-8, -4, Step_size 2^2 ---AvgErr:0.25768
+-4, -3.875, Step_size 2^-3 ---AvgErr:0.00012659
+-4, -3.75, Step_size 2^-2 ---AvgErr:0.0011535
+-4, -3.5, Step_size 2^-1 ---AvgErr:0.012067
+-4, -3, Step_size 2^0 ---AvgErr:0.17093
+-4, -2, Step_size 2^1 ---AvgErr:4.8201
+-2, -1.875, Step_size 2^-3 ---AvgErr:0.006371
+-2, -1.75, Step_size 2^-2 ---AvgErr:0.057361
+-2, -1.5, Step_size 2^-1 ---AvgErr:0.58073
+-2, -1, Step_size 2^0 ---AvgErr:7.2731
+-1, -0.875, Step_size 2^-3 ---AvgErr:0.028165
+-1, -0.75, Step_size 2^-2 ---AvgErr:0.23593
+-1, -0.5, Step_size 2^-1 ---AvgErr:1.9809
+-0.5, -0.375, Step_size 2^-3 ---AvgErr:0.028394
+-0.5, -0.25, Step_size 2^-2 ---AvgErr:0.20609
+-0.5, 0, Step_size 2^-1 ---AvgErr:1.1737
+-0.5, 0.5, Step_size 2^0 ---AvgErr:2.3475
+0.5, 0.625, Step_size 2^-3 ---AvgErr:0.031352
+0.5, 0.75, Step_size 2^-2 ---AvgErr:0.25423
+0.5, 1, Step_size 2^-1 ---AvgErr:1.9809
+1, 1.125, Step_size 2^-3 ---AvgErr:0.02496
+1, 1.25, Step_size 2^-2 ---AvgErr:0.18607
+1, 1.5, Step_size 2^-1 ---AvgErr:1.2732
+1, 2, Step_size 2^0 ---AvgErr:7.2731
+2, 2.125, Step_size 2^-3 ---AvgErr:0.0050533
+2, 2.25, Step_size 2^-2 ---AvgErr:0.036114
+2, 2.5, Step_size 2^-1 ---AvgErr:0.23165
+2, 3, Step_size 2^0 ---AvgErr:1.2248
+2, 4, Step_size 2^1 ---AvgErr:4.8201
+4, 4.125, Step_size 2^-3 ---AvgErr:9.8622e-05
+4, 4.25, Step_size 2^-2 ---AvgErr:0.00070014
+4, 4.5, Step_size 2^-1 ---AvgErr:0.004446
+4, 5, Step_size 2^0 ---AvgErr:0.023229
+4, 6, Step_size 2^1 ---AvgErr:0.090554
+4, 8, Step_size 2^2 ---AvgErr:0.25768
+4, 12, Step_size 2^3 ---AvgErr:0.60093
+4, 20, Step_size 2^4 ---AvgErr:1.2877
+
+ans =
+
+   577
+
+
+count =
+
+    11
+
+sel 0: xi=0xC000 yi=0xFC00 mi=0x0000
+sel 1: xi=0xE000 yi=0xFC00 mi=0x0000
+sel 2: xi=0xF000 yi=0xFC01 mi=0x0012
+sel 3: xi=0xF800 yi=0xFC25 mi=0x00CF
+sel 4: xi=0xFC00 yi=0xFCF4 mi=0x0265
+sel 5: xi=0xFE00 yi=0xFE27 mi=0x03B2
+sel 6: xi=0x0200 yi=0x01D9 mi=0x0265
+sel 7: xi=0x0400 yi=0x030C mi=0x00CF
+sel 8: xi=0x0800 yi=0x03DB mi=0x0012
+sel 9: xi=0x1000 yi=0x03FF mi=0x0000
+
+ans =
+
+    0.0430
+
+>> 
