@@ -2,7 +2,7 @@
 
 A neural network that computes **ExOR** and **ExNOR** of two inputs, built entirely from logic gates, adders and multiplexers in Logisim. It uses a piece-wise linear **PLAN approximation of tanh** and a hand-built **radix-8 Booth multiplier with a carry-save adder (CSA) tree**, all in 16-bit fixed point **FXP(6,10)**.
 
-![tanh vs PLAN approximation](docs/images/tanh_vs_plan.jpeg)
+![Top-level ANN interface in Logisim](docs/images/01_top_level_interface.png)
 
 > Course project, CSE526 (Group 04) by Abdulwahab Shaikh (AU2440099) and Priyam Modi (AU2440030).
 
@@ -17,6 +17,28 @@ A neural network that computes **ExOR** and **ExNOR** of two inputs, built entir
 | **Activation** | PLAN tanh, 10 sections, 9 comparators + priority encoder + three 16:1 mux tables, max error vs tanh 0.044 |
 | **Output bits** | `ExOR_Bit = (Y5 ≥ 0.5)`, `ExNOR_Bit = (Y6 ≥ 0.5)` |
 | **Verified** | 8815 test cycles, hardware output bit-exact with the Python model, 100 % classification |
+
+## Circuit screenshots
+
+**1. Top-level interface.** Two 16-bit inputs (X1, X2) go in, and the FXP outputs Y5/Y6 plus the ExOR and ExNOR bits come out.
+
+![Top-level interface](docs/images/01_top_level_interface.png)
+
+**2. Network layers (`ANN_main`).** Four hidden neurons (Y1–Y4) feed two output neurons: Y5 = ExOR from (Y1, Y2) and Y6 = ExNOR from (Y3, Y4). Weights are 16-bit constants, and each output bit is a comparator against `0x0200` (0.5).
+
+![Network layers](docs/images/02_network_layers.png)
+
+**3. Single neuron (`Neuron`).** Two FXP multipliers and two adders compute `Z = X1·W1 + X2·W2 + Wb`, then PLAN tanh gives `Y`.
+
+![Single neuron](docs/images/03_neuron.png)
+
+**4. PLAN tanh (`PLAN_tanh`).** Nine comparators and a priority encoder pick one of 10 sections. Three 16:1 multiplexers supply `xi`, `yi` and `mi`, and the output is `Y = yi + mi·(X − xi)`.
+
+![PLAN tanh implementation](docs/images/04_plan_tanh.png)
+
+The plot below shows PLAN (red) against true tanh (blue); the maximum error is 0.044.
+
+![tanh vs PLAN approximation](docs/images/tanh_vs_plan.jpeg)
 
 ## Requirements
 
